@@ -1,1 +1,1 @@
-Welcome to the htmltest wiki!
+Installation and usage instructions are in the [README](https://github.com/wjdp/htmltest/blob/master/README.md). Pages on this wiki are for _advanced usage_, usage scenarios/tutorials, and internal documentation. 
