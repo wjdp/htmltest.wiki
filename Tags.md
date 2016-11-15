@@ -1,0 +1,41 @@
+| Tag / Attr            | HTML | Support?       | Function       |
+|-----------------------|------|----------------|----------------|
+| `a href=url`            | 4    | Y    | checkLink |
+| `applet archive=url`    | 4    |              |
+| `applet codebase=url`   | 4    |              |
+| `area href=url`         | 4    | Y | checkGeneric |
+| `base href=url`         | 4    | Y | checkGeneric |
+| `blockquote cite=url`   | 4    |              |
+| `body background=url`   | 4    |              |
+| `del cite=url`          | 4    |              |
+| `form action=url`       | 4    |              |
+| `frame src=url`         | 4    | Y | checkGeneric |
+| `frame longdesc=url`    | 4    |              |
+| `head profile=url`      | 4    |              |
+| `iframe src=url`        | 4    | Y | checkGeneric |
+| `iframe longdesc=url`   | 4    | Depreciated  |
+| `img longdesc=url`      | 4    |              |
+| `img src=url`           | 4    | Y | checkImg     |
+| `img srcset=url1` res1 url2 res2` | 5 |        |
+| `img usemap=url`        | 4    |              |
+| `input src=url`         | 4    |              |
+| `input usemap=url`      | 4    |              |
+| `ins cite=url`          | 4    |              |
+| `link href=url`         | 4    | Y | checkLink    |
+| `meta http-equiv="refresh" content="seconds; url"` | 4 |  |
+| `object archive=url`    | 4    |              |
+| `object classid=url`    | 4    |              |
+| `object codebase=url`   | 4    |              |
+| `object data=url`       | 4    | Y | checkGeneric |
+| `object usemap=url`     | 4    |              |
+| `q cite=url`            | 4    |              |
+| `script src=url`        | 4    | Y | checkScript  |
+| `audio src=url`         | 5    | Y | checkGeneric |
+| `button formaction=url` | 5     |              |
+| `command icon=url`      | 5     |              |
+| `embed src=url`         | 5     | Y | checkGeneric |
+| `html manifest=url`     | 5     |              |
+| `input formaction=url`  | 5     |              |
+| `source src=url`        | 5     | Y | checkGeneric |
+| `video poster=url`      | 5     | Y | checkGeneric |
+| `video src=url`         | 5     | Y | checkGeneric |
