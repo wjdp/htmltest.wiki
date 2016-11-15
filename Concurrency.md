@@ -1,3 +1,7 @@
+Concurrent processing of documents is enabled with the `TestFilesConcurrently` config boolean. External link checking and to a much lesser extent, still significant on a large site, the parsing of HTML files occupies the most time in htmltest. Running these tasks concurrently speeds up testing.
+
+## Call Stack
+
 As for sequential testing we start via the CLI
 
 - `cmd/main.go` calls
@@ -10,7 +14,7 @@ As for sequential testing we start via the CLI
 
 A channel is used in htmltest.testDocuments to control the number of `testDocument` goroutines started. Without this we hit the limit of open files pretty quickly on a big site.
 
-The only other thing that's limited is external link checking (HTTP GETs). Opening many HTTP connections causes them all to be slow, meaning the timeout has to be increased. It's not been tested but seems straightforward that lowering this limit will improve performance overall.
+The only other thing that's limited is external link checking (HTTP GETs), again with a channel stored in `HtmlTest.httpChannel`. Opening many HTTP connections causes them all to be slow, meaning the timeout has to be increased. It's not been tested but seems straightforward that lowering this limit will improve performance overall.
 
 ## Current Issues
 
