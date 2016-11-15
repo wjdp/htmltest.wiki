@@ -11,7 +11,6 @@ Tag / Attr                        | HTML | Support?                             
 `del cite=url`                    | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `embed src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
 `form action=url`                 | 4    |                                            |
-`frame src=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `iframe src=url`                  | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `img src=url`                     | 4    | ![Yes][fa-check] Yes                       | checkImg
 `img srcset=url1` res1 url2 res2` | 5    | ![Planned][fa-clock-o] [Planned][issue-19] |
@@ -38,6 +37,7 @@ The following tag/attribute combinations are known but are depreciated in HTML5.
 - `applet codebase=url`
 - `body background=url`
 - `frame longdesc=url`
+- `frame href=url`
 - `head profile=url`
 - `iframe longdesc=url`
 - `img longdesc=url`
