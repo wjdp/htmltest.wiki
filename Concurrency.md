@@ -18,4 +18,4 @@ The only other thing that's limited is external link checking (HTTP GETs), again
 
 ## Current Issues
 
-- The cache is thread safe, however if the first set of documents (128) all ask for the same remote resource, a font for example, 128 HTTP calls are queued. The first cache get call to get through should set a _STANDBY_ parameter on that item in the cache; creation of the cache ref should be made on this first GET. A mutex will be needed here to prevent multiple standbys getting through.
+- [#5](https://github.com/wjdp/htmltest/issues/5) The cache is thread safe, however if the first set of documents (128) all ask for the same remote resource, a font for example, 128 HTTP calls are queued. The first cache get call to get through should set a _STANDBY_ parameter on that item in the cache; creation of the cache ref should be made on this first GET. A mutex will be needed here to prevent multiple standbys getting through.
