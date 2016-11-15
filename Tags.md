@@ -4,15 +4,19 @@ Tag / Attr                        | HTML | Support?                             
 :-------------------------------- | :--- | :----------------------------------------- | :-----------
 `a href=url`                      | 4    | ![Yes][fa-check] Yes                       | checkLink
 `area href=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
-`base href=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
+`audio src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
+`base href=url`                   | 4    | ![Yes][fa-check] Yes, relative only        | 
 `blockquote cite=url`             | 4    | ![Yes][fa-check] Yes                       | checkGeneric
+`button formaction=url`           | 5    |                                            |
 `del cite=url`                    | 4    | ![Yes][fa-check] Yes                       | checkGeneric
+`embed src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
 `form action=url`                 | 4    |                                            |
 `frame src=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `iframe src=url`                  | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `img src=url`                     | 4    | ![Yes][fa-check] Yes                       | checkImg
 `img srcset=url1` res1 url2 res2` | 5    | ![Planned][fa-clock-o] [Planned][issue-19] |
 `img usemap=url`                  | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
+`input formaction=url`            | 5    |                                            |
 `input src=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `input usemap=url`                | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
 `ins cite=url`                    | 4    | ![Yes][fa-check] Yes                       | checkGeneric
@@ -22,10 +26,6 @@ Tag / Attr                        | HTML | Support?                             
 `object usemap=url`               | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
 `q cite=url`                      | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `script src=url`                  | 4    | ![Yes][fa-check] Yes                       | checkScript
-`audio src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
-`button formaction=url`           | 5    |                                            |
-`embed src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
-`input formaction=url`            | 5    |                                            |
 `source src=url`                  | 5    | ![Yes][fa-check] Yes                       | checkGeneric
 `video poster=url`                | 5    | ![Yes][fa-check] Yes                       | checkGeneric
 `video src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
