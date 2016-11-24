@@ -1,4 +1,4 @@
-The following are HTML attributes that are known to have attributes with URL values and their support in htmltest.
+The following table shows HTML tags and attributes that are known to contain URL values and their support in htmltest.
 
 Tag / Attr                        | HTML | Support?                                   | Function
 :-------------------------------- | :--- | :----------------------------------------- | :-----------
@@ -20,7 +20,7 @@ Tag / Attr                        | HTML | Support?                             
 `input usemap=url`                | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
 `ins cite=url`                    | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `link href=url`                   | 4    | ![Yes][fa-check] Yes                       | checkLink
-`meta http-equiv="refresh"`       | 4    | ![Planned][fa-clock-o] [Planned][issue-20] |
+`meta http-equiv="refresh"`       | 4    | ![Yes][fa-check] Yes                       | checkMeta 
 `object data=url`                 | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `object usemap=url`               | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
 `q cite=url`                      | 4    | ![Yes][fa-check] Yes                       | checkGeneric
@@ -31,7 +31,7 @@ Tag / Attr                        | HTML | Support?                             
 
 # Depreciated
 
-The following tag/attribute combinations are known but are depreciated in HTML5.
+The following tag/attribute combinations are known but are depreciated in HTML5 and are therefore unsupported in htmltest.
 
 - `applet archive=url`
 - `applet codebase=url`
