@@ -9,6 +9,7 @@ Tag / Attr                        | HTML | Support?                             
 `blockquote cite=url`             | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `button formaction=url`           | 5    |                                            |
 `del cite=url`                    | 4    | ![Yes][fa-check] Yes                       | checkGeneric
+`DOCTYPE`                         | ~    | ![Yes][fa-check] Yes                       | checkDoctype
 `embed src=url`                   | 5    | ![Yes][fa-check] Yes                       | checkGeneric
 `form action=url`                 | 4    |                                            |
 `iframe src=url`                  | 4    | ![Yes][fa-check] Yes                       | checkGeneric
