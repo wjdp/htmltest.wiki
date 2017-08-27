@@ -1,1 +1,1 @@
-Installation and usage instructions are in the [README](https://github.com/wjdp/htmltest/blob/master/README.md). Pages on this wiki are for _advanced usage_, usage scenarios/tutorials, and internal documentation. 
+Installation and usage instructions are in the [README](https://github.com/wjdp/htmltest/blob/master/README.md). Pages on this wiki are for usage scenarios/tutorials, _advanced usage_, and internal documentation. 
