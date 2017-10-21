@@ -15,7 +15,7 @@ Tag / Attr                        | HTML | Support?                             
 `iframe src=url`                  | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `img src=url`                     | 4    | ![Yes][fa-check] Yes                       | checkImg
 `img srcset=url1 res1 url2 res2`  | 5    | ![Planned][fa-clock-o] [Planned][issue-19] |
-`img usemap=url`                  | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
+`img usemap=url`                  | 4    | ![Yes][fa-check] Yes                       | checkImg
 `input formaction=url`            | 5    |                                            |
 `input src=url`                   | 4    | ![Yes][fa-check] Yes                       | checkGeneric
 `input usemap=url`                | 4    | ![Planned][fa-clock-o] [Planned][issue-19] |
