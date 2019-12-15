@@ -1,4 +1,4 @@
-<img src="https://discourse.gohugo.io/uploads/gohugo/45/26e2c8c78cd649dc.png" align="right" height="73px" />
+<img src="https://d33wubrfki0l68.cloudfront.net/c38c7334cc3f23585738e40334284fddcaf03d5e/2e17c/images/hugo-logo-wide.svg" align="right" height="73px" />
 
 [Hugo](https://gohugo.io) is a popular static site generator written in Go. 
 
@@ -15,3 +15,7 @@ DirectoryPath: public
 ```
 
 All configuration options are outlined on the site's main git page [here](https://github.com/wjdp/htmltest)
+
+## Articles
+
+- [Hugo the Great - CI with Hugo and Azure DevOps](https://developer.rackspace.com/blog/Hugo-the-Great-CI-with-Hugo-and-Azure-DevOps/)
